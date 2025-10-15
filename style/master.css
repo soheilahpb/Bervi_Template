@@ -1,0 +1,446 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+body #main {
+  width: 100%;
+  height: 100vh;
+  overflow-y: scroll;
+}
+body #main > main {
+  width: 100%;
+  height: auto;
+}
+body #main > main > #scroll {
+  display: none;
+  padding: 10px;
+  background-color: aqua;
+  color: chocolate;
+  position: fixed;
+  top: 0;
+  left: 0;
+}
+body #main > main .head {
+  width: 100%;
+  background-color: black;
+}
+body #main > main .head > .header {
+  padding: 20px;
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+body #main > main .head > .header > figure {
+  width: 20%;
+  justify-content: end;
+}
+body #main > main .head > .header > nav {
+  width: 60%;
+  align-items: center;
+  justify-content: center;
+}
+body #main > main .head > .header > nav > ul {
+  width: 90%;
+  list-style-type: none;
+  align-items: center;
+  justify-content: space-evenly;
+}
+body #main > main .head > .header > nav > ul > li {
+  color: rgba(255, 255, 255, 0.719);
+  transition: 0.3s linear;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  text-transform: capitalize;
+  cursor: pointer;
+}
+body #main > main .head > .header > nav > ul > li:hover {
+  color: white;
+}
+body #main > main .head > .head_body {
+  padding: 10px 40px;
+}
+body #main > main .head > .head_body > .row {
+  position: relative;
+  height: 140vh;
+}
+body #main > main .head > .head_body > .row:nth-of-type(1) {
+  width: 50%;
+  overflow: hidden;
+  z-index: 10;
+}
+body #main > main .head > .head_body > .row:nth-of-type(1) > figure {
+  position: absolute;
+  left: -150%;
+  width: 100%;
+  transition: 1s linear;
+  opacity: 0.6;
+}
+body #main > main .head > .head_body > .row:nth-of-type(1) > figure > img {
+  border-radius: 4px;
+  height: 100%;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+body #main > main .head > .head_body > .row:nth-of-type(2) {
+  align-items: center;
+  justify-content: center;
+  width: 48%;
+  padding: 0px 0;
+}
+body #main > main .head > .head_body > .row:nth-of-type(2) > figure:first-of-type {
+  right: -100%;
+  position: relative;
+  transition: 1s linear;
+  z-index: 10;
+}
+body #main > main .head > .head_body > .row:nth-of-type(2) > figure:last-of-type {
+  position: absolute;
+  width: 150px;
+  height: 400px;
+  right: -64px;
+  bottom: 30px;
+  opacity: 0;
+  transition: 1s linear;
+  overflow: hidden;
+}
+body #main > main .head > .head_body > .row:nth-of-type(2) > figure:last-of-type > img {
+  transform: rotate(25deg) translateX(20px) translateY(26px);
+  position: center;
+}
+body #main > main .head > .head_body > .row:nth-of-type(2) > h3 {
+  color: white;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-size: 23px;
+  text-align: center;
+  width: 80%;
+  position: relative;
+  right: -100%;
+  transition: 1s linear;
+}
+body #main > main .head > .head_body > .row:nth-of-type(2) > p {
+  width: 80%;
+  color: white;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  text-align: center;
+  position: relative;
+  left: -100%;
+  opacity: 0;
+  transition: 1s linear;
+}
+body #main > main .second {
+  width: 100%;
+  height: 100vh;
+  background-color: white;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+body #main > main .second > .row {
+  width: 100%;
+}
+body #main > main .second > .row:nth-of-type(1) {
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  margin-bottom: 30px;
+}
+body #main > main .second > .row:nth-of-type(1) > p {
+  font-weight: bold;
+  font-size: 30px;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+body #main > main .second > .row:nth-of-type(2) {
+  align-items: center;
+  justify-content: space-evenly;
+}
+body #main > main .second > .row:nth-of-type(2) > figure {
+  padding: 10px;
+}
+body #main > main .second > .row:nth-of-type(2) > figure > figcaption {
+  font-size: 25px;
+  color: black;
+  text-align: center;
+  text-transform: capitalize;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+body #main > main .second > .row:nth-of-type(2) > figure:nth-of-type(1), body #main > main .second > .row:nth-of-type(2) > figure:nth-of-type(3) {
+  opacity: 0;
+  transition: 0.8s linear;
+}
+body #main > main .second > .row:nth-of-type(3) {
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+body #main > main .second > .row:nth-of-type(3) > span {
+  width: 150px;
+  height: 40px;
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: 0.4s linear;
+}
+body #main > main .second > .row:nth-of-type(3) > span:hover {
+  background-color: #F0811A;
+  border: 2px solid #F0811A;
+}
+body #main > main .second > .row:nth-of-type(3) > span > a {
+  text-decoration: none;
+  color: white;
+  text-transform: capitalize;
+}
+body #main > main .third {
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+  border: 1px solid black;
+  z-index: -1;
+}
+body #main > main .third > img {
+  width: 100%;
+  -o-object-fit: contain;
+     object-fit: contain;
+  position: absolute;
+}
+body #main > main .forth {
+  width: 100%;
+  height: 100vh;
+}
+body #main > main .forth > div:nth-of-type(1) {
+  width: 48%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: start;
+  padding-left: 150px;
+  justify-content: center;
+}
+body #main > main .forth > div:nth-of-type(1) > * {
+  height: 100px;
+  margin: 30px 0;
+}
+body #main > main .forth > div:nth-of-type(1) > h3 {
+  height: 50px;
+  text-transform: capitalize;
+  font-size: 30px;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+body #main > main .forth > div:nth-of-type(1) > p {
+  width: 100%;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  color: rgba(0, 0, 0, 0.514);
+  font-size: 20px;
+  margin: 20px 0;
+}
+body #main > main .forth > div:nth-of-type(1) > span {
+  height: 50px;
+  width: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  transition: 0.4s linear;
+}
+body #main > main .forth > div:nth-of-type(1) > span:hover {
+  background-color: #F0811A;
+  border: 2px solid #F0811A;
+}
+body #main > main .forth > div:nth-of-type(1) > span > a {
+  text-decoration: none;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  text-transform: capitalize;
+  color: white;
+}
+body #main > main .forth > div:nth-of-type(2) {
+  width: 50%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  display: flex;
+}
+body #main > main .forth > div:nth-of-type(2) > iframe {
+  width: 90%;
+  height: 60%;
+}
+body #main > main > .fifth {
+  width: 100%;
+  height: 100vh;
+}
+body #main > main > .fifth > div {
+  width: 50%;
+}
+body #main > main > .fifth > div:nth-of-type(1) > figure {
+  width: 100%;
+  height: 95%;
+}
+body #main > main > .fifth > div:nth-of-type(1) > figure > img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transform: scale(1.5);
+  opacity: 0;
+  transition: 1s linear;
+}
+body #main > main > .fifth > div:nth-of-type(2) {
+  width: 48%;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: start;
+  padding-left: 150px;
+  justify-content: center;
+}
+body #main > main > .fifth > div:nth-of-type(2) > * {
+  height: 100px;
+  margin: 30px 0;
+}
+body #main > main > .fifth > div:nth-of-type(2) > h3 {
+  height: 50px;
+  text-transform: capitalize;
+  font-size: 30px;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+body #main > main > .fifth > div:nth-of-type(2) > p {
+  width: 75%;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  color: rgba(0, 0, 0, 0.514);
+  font-size: 20px;
+}
+body #main > main > .fifth > div:nth-of-type(2) > span {
+  height: 50px;
+  width: 120px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: black;
+  transition: 0.4s linear;
+}
+body #main > main > .fifth > div:nth-of-type(2) > span:hover {
+  background-color: #F0811A;
+  border: 2px solid #F0811A;
+}
+body #main > main > .fifth > div:nth-of-type(2) > span > a {
+  text-decoration: none;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  text-transform: capitalize;
+  color: white;
+}
+body #main > main > .last {
+  background-image: url("../imgs/last_image_bg.jpg");
+  width: 100%;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+body #main > main > .last > * {
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  text-align: center;
+}
+body #main > main > .last > p {
+  color: black;
+  width: 100%;
+  position: relative;
+  left: -50%;
+  opacity: 0;
+}
+body #main > main > .last > p:nth-of-type(1) {
+  transition: 1s linear;
+  font-size: 30px;
+  font-weight: 400;
+  margin-top: 80px;
+}
+body #main > main > .last > p:nth-of-type(2) {
+  transition: 0.5s linear;
+  margin: -60px 10px;
+  font-weight: 900;
+  text-transform: capitalize;
+  font-size: 130px;
+}
+body #main > main > .last > span {
+  width: 50%;
+}
+body #main > main > .last > span > a {
+  text-decoration: none;
+  color: white;
+  border: 2px solid white;
+  border-radius: 20px;
+  padding: 26px 80px;
+  transition: 0.4s linear;
+  text-transform: capitalize;
+  font-size: 24px;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+}
+body #main > main > .last > span > a:hover {
+  background-color: #F0811A;
+  border: 2px solid #F0811A;
+}
+body #main > main > .footer {
+  width: 100%;
+  height: 80vh;
+  background: #000;
+  position: relative;
+  align-items: center;
+  justify-content: center;
+}
+body #main > main > .footer > figure {
+  overflow: hidden;
+  position: absolute;
+  width: 250px;
+  height: 450px;
+  right: 0;
+  bottom: 0;
+}
+body #main > main > .footer > figure > img {
+  position: absolute;
+  right: 0;
+  bottom: 10%;
+  opacity: 0;
+  transition: 1s linear;
+}
+body #main > main > .footer > .row {
+  width: 70%;
+  height: 200px;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+body #main > main > .footer > .row > h3 {
+  color: white;
+  margin: 20px;
+  font-size: 20px;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-weight: 600;
+}
+body #main > main > .footer > .row > input {
+  width: 50%;
+  height: 30px;
+  margin: 20px;
+  text-align: center;
+}
+body #main > main > .footer > .row > span {
+  margin: 20px;
+}
+body #main > main > .footer > .row > span > a {
+  text-decoration: none;
+  color: white;
+  font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
+  font-size: 20px;
+  padding: 20px 35px;
+  border: 1px solid #F0811A;
+  transition: 0.4s;
+}
+body #main > main > .footer > .row > span > a:hover {
+  background-color: #F0811A;
+  color: black;
+}/*# sourceMappingURL=master.css.map */

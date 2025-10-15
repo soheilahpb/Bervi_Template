@@ -1,7 +1,7 @@
 📌  [Demo](https://soheilahpb.github.io/Bervi_Template/)
 ---
 - <a href="https://fa.piliapp.com/emoji/list/?skin=1f3fb" class="active">👩🏻‍💻</a>Developed by soheila hasanpoor.
-- <a href="https://fa.piliapp.com/emoji/list/?skin=1f3fb" class="active">📅</a>Created : 2024-12-08.
+- <a href="https://fa.piliapp.com/emoji/list/?skin=1f3fb" class="active">📅</a>Created : 2024-01-28.
 - <a title="Symbols" href="https://fa.piliapp.com/emoji/list/?skin=1f3fb#symbols">✅</a> Technologies Used : Html , css , tailwind , javasript.
 - 🔘 Role : Frontend`
 - 📞How to reach me : with my 
